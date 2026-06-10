@@ -14,6 +14,12 @@ class ContractStatus(Enum):
   GEACCEPTEERD = "Geaccepteerd"
   VAN_KRACHT = "Van kracht"
 
+class SoortOnderdeel(Enum): # Dit zijn overigens voorbeelden, ik ga niet alle onderdelen uitmappen, 
+  BRUGDEK = "Brugdek"   # dat kan zelfs gebaseerd op lit. onderzoek bijna niet.  
+  LANDHOOFD = "Landhoofd"
+  PIJLER = "Pijler"
+  BEWEEGBAAR_VAL = "Beweegbaar val"
+
 #======================================= RAPPORTEN ==================================================
 class RapportType(Enum):
   NETWERKRAPPORTAGE = "Netwerkrapportage"
@@ -22,3 +28,13 @@ class RapportType(Enum):
   STORINGSRAPPORT = "Storingsrapport"
   ONDERHOUDSRAPPORT = "Onderhoudsrapport"
   MELDINGSRAPPORT = "Meldingsrapport"
+
+class InformatieRapportType(Enum):
+  CONTROLERAPPORT = "Controlerapport"    
+  VALIDATIERAPPORT = "Validatierapport"  
+  ANALYSERAPPORT = "Analyserapport"  
+
+class InformatieVerwerkingsType(Enum):
+  CONTROLE = "Controle"    
+  VALIDATIE = "Validatie"  
+  ANALYSE = "Analyse"  
